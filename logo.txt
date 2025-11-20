@@ -1,0 +1,60 @@
+Types of Logos
+
+1. Emblem Logo
+
+Definition: A logo inside a symbol, badge, or crest.
+
+Examples: Starbucks, Warner Bros (WB), NFL
+
+
+
+2. Mascot Logo
+
+Definition: A logo that includes a character/illustration as a mascot.
+
+Examples: Wendy’s, KFC, [any cartoon-style mascot]
+
+
+
+3. Pictorial Mark
+
+Definition: A logo made of an icon or picture only.
+
+Examples: Twitter, Shell, Apple
+
+
+
+4. Abstract Mark
+
+Definition: A logo designed with shapes or abstract symbols.
+
+Examples: Pepsi, Nike, Adidas
+
+
+
+5. Word Mark
+
+Definition: A logo using only the brand name in a unique font.
+
+Examples: Google, eBay, Coca-Cola
+
+
+
+6. Letter Mark
+
+Definition: A logo made of initials or short letters.
+
+Examples: Netflix, CNN, HP
+
+
+
+7. Combination Mark
+
+Definition: A logo that combines text and an icon/mascot.
+
+Examples: Mastercard, Amazon, Puma
+
+
+Create a logo for a company named 'NFL' The logo should incorporate a simple coding related symbol or icon. 
+Use only one colors and blue their gradient to achieve a sleek and modern look. 
+The design should convey innovation and digital sophistication 

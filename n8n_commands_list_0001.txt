@@ -1,0 +1,32 @@
+
+
+
+npx n8n
+
+
+npm install n8n -g
+
+
+
+npm install -g n8n@0.126.1
+
+
+
+npm install -g n8n@next
+
+
+
+n8n
+# or
+n8n start
+
+
+npm update -g n8n
+
+
+npm install -g n8n@next
+
+
+n8n start --tunnel
+
+

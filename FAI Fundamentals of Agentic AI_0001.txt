@@ -1,0 +1,211 @@
+
+
+Exam L1:P4 — FAI Fundamentals of Agentic AI (Practice MCQs)
+Instructions
+
+Each question has A/B/C/D options.
+
+Correct answer is shown with ✅ tick.
+
+Covers all topics listed in the syllabus.
+
+Prompt Engineering
+
+Q1. What does the temperature parameter mainly control in OpenAI prompt engineering?
+A) The length of memory window
+✅ B) The randomness/creativity of outputs
+C) The number of tool calls allowed
+D) The probability of safe completions
+
+Q2. Which parameter restricts the model to choose only from the top k probable tokens?
+A) temperature
+✅ B) top_k
+C) top_p
+D) frequency_penalty
+
+Q3. Which prompting method breaks down reasoning into structured intermediate steps?
+A) Safe System Messages
+✅ B) Chain of Thought Prompting
+C) Tree of Thoughts Prompting
+D) Memory Hooks
+
+Q4. Tree of Thoughts prompting is best described as:
+A) A single linear reasoning chain
+B) A tool-specific schema
+✅ C) A branching reasoning method exploring multiple paths
+D) A safe system message format
+
+Markdown
+
+Q5. In Markdown, how do you make a list with automatic numbering?
+A) Use * before items
+B) Use - before items
+✅ C) Use 1., 2., 3. etc. before items
+D) Use # before items
+
+Q6. In Markdown, how can you make an image clickable with a tooltip?
+A) ![alt](img.png)
+✅ B) [![alt](img.png "tooltip")](https://link.com)
+C) <img src="img.png">
+D) [[img]](link)
+
+Pydantic
+
+Q7. Which of the following is true about BaseModel compared to 
+@pydantic.dataclasses.dataclass?
+A) Dataclass provides schema generation, BaseModel does not
+✅ B) BaseModel provides validation + schema, dataclass is lighter
+C) Both are identical in speed & features
+D) BaseModel is always faster
+
+Q8. What do type hints in Pydantic models enable?
+A) Faster code execution only
+✅ B) Automatic validation and schema definition
+C) Only editor autocompletion
+D) None of the above
+
+Q9. Why would you use a dataclass as output_type in an Agent?
+A) To disable validation
+✅ B) To enforce structured output schema
+C) To override tool behavior
+D) To increase creativity
+
+OpenAI Agents SDK
+
+Q10. What is the main purpose of a handoff?
+A) Resetting memory
+✅ B) Transferring control between agents/workflows
+C) Logging traces
+D) Setting model temperature
+
+Q11. Which of the following is NOT a correct handoff parameter?
+A) input_type
+B) input_filter
+✅ C) output_trace
+D) is_enabled
+
+Q12. In Agents SDK, what are guardrail tripwires used for?
+A) Formatting Markdown
+B) Improving creativity
+✅ C) Detecting/blocking undesired behaviors
+D) Running sessions faster
+
+Q13. What’s the difference between a trace and a span?
+A) Trace = one step, Span = full run
+✅ B) Trace = full run, Span = single operation inside trace
+C) Both are the same
+D) Trace = tool calls only
+
+Q14. Which hook type runs inside an agent execution?
+A) MarkdownHooks
+✅ B) RunHooks
+C) ToolHooks
+D) ChainHooks
+
+Q15. If an agent exceeds max allowed turns, which error is raised?
+A) ModelBehaviorError
+✅ B) MaxTurnsExceeded
+C) ToolError
+D) SessionError
+
+Q16. The run, run_sync, and run_streamed methods belong to which component?
+A) Agent
+✅ B) Runner
+C) Session
+D) Tool Context
+
+Q17. The resolve() method in ModelSettings is used for:
+A) Resetting tool choice
+✅ B) Finalizing model configuration with defaults
+C) Handling errors
+D) Resetting memory
+
+Q18. In the Agents SDK, what does output_type behavior enforce?
+A) Memory persistence
+✅ B) Schema validation & strictness for responses
+C) Tool overrides
+D) Random exploration
+
+Q19. Why are safe system messages important?
+A) To increase randomness in outputs
+✅ B) To prevent the model from leaking or exposing sensitive data
+C) To manage markdown formatting
+D) To speed up execution
+
+Q20. Which of these improves reasoning transparency for the model?
+A) Frequency Penalty
+B) Safe System Message
+✅ C) Chain of Thought prompting
+D) ModelSettings.resolve()
+
+Markdown (continued)
+
+Q21. Which syntax creates a bulleted list in Markdown?
+A) #
+✅ B) - or *
+C) >
+D) 1.
+
+Q22. Which of these Markdown syntaxes is valid for showing a tooltip on an image?
+A) ![Image](file.png:tooltip)
+✅ B) ![Alt](img.png "Tooltip")
+C) [[img.png|Tooltip]]
+D) <image src="img.png" alt="Tooltip">
+
+Pydantic (continued)
+
+Q23. What happens if a wrong type is provided to a BaseModel field?
+A) The model ignores it
+✅ B) Pydantic raises a validation error
+C) The value is silently cast without checks
+D) The agent handoff is triggered
+
+Q24. Which is a correct benefit of @pydantic.dataclasses.dataclass over BaseModel?
+A) Always generates JSON schema
+✅ B) Lightweight, integrates with Python stdlib dataclasses
+C) Better error handling for agent tools
+D) Handles session context automatically
+
+OpenAI Agents SDK (continued)
+
+Q25. Which component manages conversation state across multiple turns?
+A) Runner
+B) Tool Context
+✅ C) Session
+D) Guardrails
+
+Q26. In error handling, which exception indicates model misbehavior or invalid output?
+A) MaxTurnsExceeded
+✅ B) ModelBehaviorError
+C) ToolSchemaError
+D) RunContextError
+
+Q27. Which SDK feature provides callbacks at different execution stages?
+A) Guardrails
+B) Handoffs
+✅ C) Hooks (RunHooks, AgentHooks)
+D) Sessions
+
+Q28. Which of these belongs to Runner methods?
+A) handoff()
+✅ B) run_streamed()
+C) memory.save()
+D) output_type.validate()
+
+Q29. The purpose of dynamic instructions in Agents SDK is:
+A) To lock memory
+✅ B) To modify agent behavior at runtime
+C) To disable guardrails
+D) To override schema defaults
+
+Q30. In output_type schema strictness, what happens if the model produces invalid data?
+A) It is accepted as-is
+✅ B) Validation error is raised and handled
+C) Converted into plain text
+D) Stored in conversation memory only
+
+✅ Now you have the full 30-question MCQ exam prep set with correct answers marked.
+
+Would you like me to also prepare a mock exam version (without answers shown, 
+with pass/fail at the end) 
+so you can test yourself under exam-like conditions?

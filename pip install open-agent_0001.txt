@@ -1,0 +1,10 @@
+
+
+
+pip install open-agent
+
+
+python main.py
+
+
+pip install open-agent python-dotenv

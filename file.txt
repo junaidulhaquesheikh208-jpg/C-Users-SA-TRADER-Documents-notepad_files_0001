@@ -1,0 +1,16 @@
+1 = http://localhost:5678/home/workflows
+n8n
+2 = https://web.whatsapp.com/
+3 = https://docs.google.com/document/d/1ScLDIqXRdlqfP10tRpGdbZvvUGJoPglc2Sd-0MgJY24/edit?pli=1&tab=t.0
+openai sdk
+4 = https://jamshed786.app.n8n.cloud/workflow/4SHkNiqHslFTTaXu/66686b
+
+5 = https://jamshed786.app.n8n.cloud/workflow/aIoMWGgJlZ368JnG
+n8n
+6 = https://aistudio.google.com/prompts/1RwH6UvbcoKz7v1SkGQpyHapmLdzd6T74
+
+7 = https://excel.cloud.microsoft/open/onedrive/?docId=493D01B204C66A25%21sb2a5fabd241f4fce986d69b1a54abde0&driveId=493d01b204c66a25
+
+8 = https://labs.google/fx/tools/flow/project/234e3750-69c2-4436-8b4b-99c28a5b2481
+
+9 = https://notebooklm.google.com/notebook/98bcf2af-465e-49d9-9137-49ad664f14d2
